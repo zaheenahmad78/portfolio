@@ -4,124 +4,49 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zaheen Ahmad | AI & Automation Developer</title>
-  <meta name="description" content="Portfolio of Zaheen Ahmad — AI & Automation Developer building intelligent chatbots, BI agents, and automation workflows." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    :root {
-      --bg: #0a0e17;
-      --bg-soft: #111827;
-      --card: #151c2c;
-      --border: #1f2a3f;
-      --text: #e5e7eb;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-2: #818cf8;
-      --gradient: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
-    }
-
+    :root { --bg: #0a0e17; --bg-soft: #111827; --card: #151c2c; --border: #1f2a3f; --text: #e5e7eb; --muted: #94a3b8; --accent: #38bdf8; --accent-2: #818cf8; --gradient: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%); }
     html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     a { color: var(--accent); text-decoration: none; transition: color .2s; }
     a:hover { color: var(--accent-2); }
-
     .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-
-    /* ---------- NAV ---------- */
-    nav {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(10, 14, 23, 0.85);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 64px;
-    }
-    .logo { font-weight: 800; font-size: 1.15rem; letter-spacing: -.5px; }
-    .logo span { background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    nav { position: sticky; top: 0; z-index: 50; background: rgba(10, 14, 23, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .logo { font-weight: 800; font-size: 1.15rem; }
+    .logo span { background: var(--gradient); -webkit-background-clip: text; color: transparent; }
     .nav-links { display: flex; gap: 28px; }
     .nav-links a { color: var(--muted); font-size: .92rem; font-weight: 500; }
     .nav-links a:hover { color: var(--text); }
-    @media (max-width: 640px) { .nav-links { display: none; } }
-
-    /* ---------- HERO ---------- */
     .hero { padding: 100px 0 80px; text-align: center; position: relative; }
-    .hero::before {
-      content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%);
-      width: 600px; height: 600px; background: radial-gradient(circle, rgba(56,189,248,.12), transparent 70%);
-      pointer-events: none;
-    }
-    .badge {
-      display: inline-block; padding: 6px 14px; border-radius: 999px;
-      border: 1px solid var(--border); background: var(--bg-soft);
-      font-size: .8rem; color: var(--muted); margin-bottom: 24px;
-    }
+    .hero::before { content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(56,189,248,.12), transparent 70%); pointer-events: none; }
+    .badge { display: inline-block; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-soft); font-size: .8rem; color: var(--muted); margin-bottom: 24px; }
     .badge .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; margin-right: 8px; animation: pulse 2s infinite; }
     @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
-
-    .hero h1 {
-      font-size: clamp(2.2rem, 6vw, 3.8rem);
-      font-weight: 800; letter-spacing: -1.5px; line-height: 1.1;
-      margin-bottom: 20px;
-    }
-    .hero h1 span { background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); font-weight: 800; letter-spacing: -1.5px; line-height: 1.1; margin-bottom: 20px; }
+    .hero h1 span { background: var(--gradient); -webkit-background-clip: text; color: transparent; }
     .hero p { color: var(--muted); font-size: 1.15rem; max-width: 620px; margin: 0 auto 36px; }
-
     .btn-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-    .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 12px 24px; border-radius: 10px; font-weight: 600; font-size: .95rem;
-      transition: transform .2s, box-shadow .2s, background .2s;
-      border: 1px solid transparent;
-    }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 10px; font-weight: 600; font-size: .95rem; transition: transform .2s, box-shadow .2s; border: 1px solid transparent; }
     .btn-primary { background: var(--gradient); color: #0a0e17; }
     .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(56,189,248,.3); color: #0a0e17; }
     .btn-outline { border-color: var(--border); color: var(--text); background: var(--bg-soft); }
     .btn-outline:hover { border-color: var(--accent); transform: translateY(-2px); }
-
-    /* ---------- SECTIONS ---------- */
     section { padding: 80px 0; }
-    .section-title {
-      font-size: 1.9rem; font-weight: 700; letter-spacing: -.8px; margin-bottom: 12px;
-    }
+    .section-title { font-size: 1.9rem; font-weight: 700; letter-spacing: -.8px; margin-bottom: 12px; }
     .section-sub { color: var(--muted); margin-bottom: 44px; max-width: 600px; }
     .section-header { text-align: center; margin-bottom: 48px; }
     .section-header .section-sub { margin-left: auto; margin-right: auto; }
-
-    /* ---------- ABOUT ---------- */
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
     .about-grid p { color: var(--muted); margin-bottom: 16px; }
     .about-grid strong { color: var(--text); }
     .skill-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-    .skill-tag {
-      padding: 6px 14px; border-radius: 8px; font-size: .85rem;
-      background: var(--bg-soft); border: 1px solid var(--border); color: var(--muted);
-    }
-    @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; gap: 28px; } }
-
-    /* ---------- PROJECTS ---------- */
+    .skill-tag { padding: 6px 14px; border-radius: 8px; font-size: .85rem; background: var(--bg-soft); border: 1px solid var(--border); color: var(--muted); }
     .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
-    .project-card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
-      padding: 28px; display: flex; flex-direction: column;
-      transition: transform .25s, border-color .25s, box-shadow .25s;
-      position: relative; overflow: hidden;
-    }
-    .project-card::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
-      background: var(--gradient); opacity: 0; transition: opacity .25s;
-    }
+    .project-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; transition: transform .25s, border-color .25s, box-shadow .25s; position: relative; overflow: hidden; }
+    .project-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gradient); opacity: 0; transition: opacity .25s; }
     .project-card:hover { transform: translateY(-6px); border-color: #2a3a56; box-shadow: 0 20px 40px rgba(0,0,0,.4); }
     .project-card:hover::before { opacity: 1; }
     .project-card h3 { font-size: 1.25rem; margin-bottom: 12px; letter-spacing: -.3px; }
@@ -129,31 +54,19 @@
     .project-card .tech { font-size: .82rem; color: var(--muted); margin-bottom: 20px; }
     .project-card .tech strong { color: var(--accent); font-weight: 600; }
     .project-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 8px; }
-    .project-links a {
-      font-size: .85rem; font-weight: 600; padding: 8px 14px; border-radius: 8px;
-      background: var(--bg-soft); border: 1px solid var(--border); color: var(--text);
-      transition: background .2s, border-color .2s;
-    }
+    .project-links a { font-size: .85rem; font-weight: 600; padding: 8px 14px; border-radius: 8px; background: var(--bg-soft); border: 1px solid var(--border); color: var(--text); transition: background .2s, border-color .2s; }
     .project-links a:hover { background: var(--accent); color: #0a0e17; border-color: var(--accent); }
-
-    /* ---------- CONTACT ---------- */
-    .contact-card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
-      padding: 56px 32px; text-align: center;
-    }
-    .contact-card h2 { font-size: 1.9rem; margin-bottom: 12px; letter-spacing: -.8px; }
+    .contact-card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 56px 32px; text-align: center; }
+    .contact-card h2 { font-size: 1.9rem; margin-bottom: 12px; }
     .contact-card p { color: var(--muted); margin-bottom: 32px; }
-
-    /* ---------- FOOTER ---------- */
     footer { border-top: 1px solid var(--border); padding: 32px 0; text-align: center; color: var(--muted); font-size: .85rem; }
     footer .socials { display: flex; gap: 20px; justify-content: center; margin-bottom: 16px; }
     footer .socials a { color: var(--muted); font-weight: 500; }
     footer .socials a:hover { color: var(--accent); }
+    @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; gap: 28px; } .nav-links { display: none; } }
   </style>
 </head>
 <body>
-
-  <!-- NAV -->
   <nav>
     <div class="container nav-inner">
       <div class="logo">Zaheen<span>.dev</span></div>
@@ -164,19 +77,15 @@
       </div>
     </div>
   </nav>
-
-  <!-- HERO -->
   <header class="hero container">
     <div class="badge"><span class="dot"></span> Available for opportunities</div>
     <h1>Hi, I'm <span>Zaheen Ahmad</span><br />AI & Automation Developer</h1>
-    <p>I build production-grade AI chatbots, business intelligence agents, and automation workflows — from LLM integration to full-stack deployment.</p>
+    <p>I build production-grade AI chatbots, business intelligence agents, and automation workflows � from LLM integration to full-stack deployment.</p>
     <div class="btn-row">
-      <a href="#projects" class="btn btn-primary">View Projects →</a>
+      <a href="#projects" class="btn btn-primary">View Projects ?</a>
       <a href="https://github.com/zaheenahmad78" target="_blank" class="btn btn-outline">GitHub</a>
     </div>
   </header>
-
-  <!-- ABOUT -->
   <section id="about">
     <div class="container">
       <div class="section-header">
@@ -184,7 +93,7 @@
       </div>
       <div class="about-grid">
         <div>
-          <p>I'm an <strong>AI & Automation Developer</strong> focused on applied AI and automation. I enjoy turning messy workflows into clean, intelligent systems — whether that's a real-time streaming chatbot or a natural-language BI agent that writes its own SQL.</p>
+          <p>I'm an <strong>AI & Automation Developer</strong> focused on applied AI and automation. I enjoy turning messy workflows into clean, intelligent systems � whether that's a real-time streaming chatbot or a natural-language BI agent that writes its own SQL.</p>
           <p>My stack spans <strong>FastAPI, Node.js, React, PostgreSQL, Redis, and LLM APIs (Groq/OpenAI)</strong>. I care about safe-by-design AI systems: read-only queries, rate limits, auth, and observability.</p>
         </div>
         <div>
@@ -209,70 +118,57 @@
       </div>
     </div>
   </section>
-
-  <!-- PROJECTS -->
   <section id="projects">
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">Projects</h2>
-        <p class="section-sub">Production-ready AI systems — each with a live demo and open-source code.</p>
+        <p class="section-sub">Production-ready AI systems � each with a live demo and open-source code.</p>
       </div>
       <div class="projects-grid">
-
-        <!-- SmartChat AI -->
         <div class="project-card">
-          <h3>🤖 SmartChat AI</h3>
+          <h3>?? SmartChat AI</h3>
           <p>Enterprise-grade AI chatbot with real-time streaming responses, voice input, MongoDB chat persistence, JWT auth, and rate limiting.</p>
           <p class="tech"><strong>Tech:</strong> Node.js, Express, MongoDB Atlas, Groq Llama 3.3, JWT, Vercel</p>
           <div class="project-links">
-            <a href="https://smartchat-ai-backend-7dn2.vercel.app/" target="_blank">🔗 Live Demo</a>
-            <a href="https://github.com/zaheenahmad78/smartchat-ai" target="_blank">💻 GitHub</a>
+            <a href="https://smartchat-ai-backend-7dn2.vercel.app/" target="_blank">?? Live Demo</a>
+            <a href="https://github.com/zaheenahmad78/smartchat-ai" target="_blank">?? GitHub</a>
           </div>
         </div>
-
-        <!-- AI BI Agent -->
         <div class="project-card">
-          <h3>📊 AI Business Intelligence Agent</h3>
-          <p>Ask business questions in plain English — get AI-written insights, generated SQL, and interactive charts. Safe read-only queries, auto chart selection, and per-user history.</p>
+          <h3>?? AI Business Intelligence Agent</h3>
+          <p>Ask business questions in plain English � get AI-written insights, generated SQL, and interactive charts. Safe read-only queries, auto chart selection, and per-user history.</p>
           <p class="tech"><strong>Tech:</strong> FastAPI, PostgreSQL, Redis, SQLAlchemy, React, Plotly.js, Groq LLM, Docker</p>
           <div class="project-links">
-            <a href="https://ai-bi-agent-gamma.vercel.app/" target="_blank">🔗 Live Demo</a>
-            <a href="https://github.com/zaheenahmad78/ai-bi-agent" target="_blank">💻 GitHub</a>
+            <a href="https://ai-bi-agent-gamma.vercel.app/" target="_blank">?? Live Demo</a>
+            <a href="https://github.com/zaheenahmad78/ai-bi-agent" target="_blank">?? GitHub</a>
           </div>
         </div>
-
-        <!-- Lead Classifier -->
         <div class="project-card">
-          <h3>⚙️ AI Workflow Lead Classifier</h3>
+          <h3>?? AI Workflow Lead Classifier</h3>
           <p>Production-ready lead management system that classifies inbound leads using an LLM and displays them on a live dashboard. Includes n8n webhook integration.</p>
           <p class="tech"><strong>Tech:</strong> FastAPI, Next.js, Groq LLM, n8n, Render, Vercel</p>
           <div class="project-links">
-            <a href="https://automation-ai-workflow-lead-classif.vercel.app" target="_blank">🔗 Live Dashboard</a>
-            <a href="https://automation-ai-workflow-lead-classifier.onrender.com/docs" target="_blank">📄 API Docs</a>
-            <a href="https://github.com/zaheenahmad78/automation-ai-workflow-lead-classifier" target="_blank">💻 GitHub</a>
+            <a href="https://automation-ai-workflow-lead-classif.vercel.app" target="_blank">?? Live Dashboard</a>
+            <a href="https://automation-ai-workflow-lead-classifier.onrender.com/docs" target="_blank">?? API Docs</a>
+            <a href="https://github.com/zaheenahmad78/automation-ai-workflow-lead-classifier" target="_blank">?? GitHub</a>
           </div>
         </div>
-
       </div>
     </div>
   </section>
-
-  <!-- CONTACT -->
   <section id="contact">
     <div class="container">
       <div class="contact-card">
         <h2>Let's build something</h2>
         <p>Open to AI/automation roles, freelance projects, and collaborations.</p>
         <div class="btn-row">
-          <a href="mailto:za9059508@gmail.com" class="btn btn-primary">✉️ Email Me</a>
+          <a href="mailto:za9059508@gmail.com" class="btn btn-primary">?? Email Me</a>
           <a href="https://github.com/zaheenahmad78" target="_blank" class="btn btn-outline">GitHub</a>
           <a href="https://www.linkedin.com/in/zaheen-ahmad-/" target="_blank" class="btn btn-outline">LinkedIn</a>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- FOOTER -->
   <footer>
     <div class="container">
       <div class="socials">
@@ -280,9 +176,8 @@
         <a href="https://www.linkedin.com/in/zaheen-ahmad-/" target="_blank">LinkedIn</a>
         <a href="mailto:za9059508@gmail.com">Email</a>
       </div>
-      <p>© 2026 Zaheen Ahmad. Built with ❤️ and a lot of AI.</p>
+      <p>� 2026 Zaheen Ahmad. Built with ?? and a lot of AI.</p>
     </div>
   </footer>
-
 </body>
 </html>
